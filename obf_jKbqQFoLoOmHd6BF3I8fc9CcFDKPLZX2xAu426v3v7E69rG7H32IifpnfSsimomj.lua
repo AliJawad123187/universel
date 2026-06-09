@@ -1,32 +1,19 @@
--- ============================================================
---   KEY SYSTEM GUI  |  Edit the two lines below to customize
--- ============================================================
- 
 local VALID_KEY = "MYKEY-2024"                       -- << YOUR KEY HERE
 local KEY_LINK  = "https://roblox.com.bz/communities/6382686415/" -- << YOUR LINK HERE
  
--- ============================================================
---   Services
--- ============================================================
 local Players        = game:GetService("Players")
 local TweenService   = game:GetService("TweenService")
 local UserInputService = game:GetService("UserInputService")
  
 local player     = Players.LocalPlayer
 local playerGui  = player:WaitForChild("PlayerGui")
- 
--- ============================================================
---   Screen GUI
--- ============================================================
+
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name            = "KeySystemGUI"
 ScreenGui.ResetOnSpawn    = false
 ScreenGui.ZIndexBehavior  = Enum.ZIndexBehavior.Sibling
 ScreenGui.Parent          = playerGui
  
--- ============================================================
---   Blur background overlay
--- ============================================================
 local Overlay = Instance.new("Frame")
 Overlay.Name              = "Overlay"
 Overlay.Size              = UDim2.new(1, 0, 1, 0)
